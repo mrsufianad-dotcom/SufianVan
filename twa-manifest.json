@@ -1,0 +1,36 @@
+{
+  "packageId": "com.sufianvanservicesouthth.billing",
+  "host": "sufianvanservicesouthth.example.com",
+  "name": "Sufian Van Billing",
+  "launcherName": "Sufian Van",
+  "display": "standalone",
+  "themeColor": "#1E3A8A",
+  "navigationColor": "#1E3A8A",
+  "navigationColorDark": "#0F172A",
+  "navigationDividerColor": "#E2E8F0",
+  "navigationDividerColorDark": "#1E293B",
+  "backgroundColor": "#F1F5F9",
+  "enableNotifications": false,
+  "startUrl": "/",
+  "iconUrl": "https://sufianvanservicesouthth.example.com/icon-512.png",
+  "maskableIconUrl": "https://sufianvanservicesouthth.example.com/icon-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "sufianvan"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://sufianvanservicesouthth.example.com/manifest.json",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "minSdkVersion": 21
+}
